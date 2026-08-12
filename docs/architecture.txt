@@ -1,0 +1,24 @@
+MEMORYMATE ARCHITECTURE
+
+User
+  |
+  v
+Web UI
+  |
+  v
+Flask AI Agent
+  |                      |                       v                      v
+Hindsight Recall        LLM
+  |                      |
+  | relevant memory      | response
+  +--------> Context ----+
+             |
+             v
+          Response
+             |
+             v
+       Hindsight Retain
+
+IMPORTANT:
+Create a real Architecture.png based on your team's final implementation.
+Do not claim demo-mode memory is live Hindsight data.

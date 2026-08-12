@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Memory — MemoryMate{% endblock %}
+{% block content %}
+<section class="page-heading">
+<span class="eyebrow">MEMORY DASHBOARD</span>
+<h1>What the agent remembers</h1>
+<p>Demo memories are displayed until the real Hindsight backend is connected.</p>
+</section>
+<div class="memory-grid">
+{% for memory in memories %}
+<article class="glass memory-card">
+<span class="tag">{{ memory.type }}</span>
+<h3>{{ memory.text }}</h3>
+<p>Source: {{ memory.source }}</p>
+<div class="meter"><span style="width: {{ (memory.relevance * 100)|round|int }}%"></span></div>
+<small>Relevance: {{ (memory.relevance * 100)|round|int }}%</small>
+</article>
+{% endfor %}
+</div>
+{% endblock %}

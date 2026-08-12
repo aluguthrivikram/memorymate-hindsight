@@ -1,0 +1,16 @@
+MEMORYMATE — SOURCE PACKAGE
+
+This ZIP is a runnable starter/demo for the Hindsight hackathon project.
+
+DEFAULT:
+- Hindsight: DEMO MODE
+- LLM: DEMO MODE
+
+BEFORE FINAL SUBMISSION:
+1. Replace TODO sections in services/memory_service.py with the actual Hindsight integration.
+2. Replace the demo LLM with the actual LLM used by your team.
+3. Test Retain -> Recall -> LLM context flow.
+4. Add real screenshots.
+5. Create docs/architecture.png.
+6. Update README with actual team/project details.
+7. Never commit API keys or .env files.

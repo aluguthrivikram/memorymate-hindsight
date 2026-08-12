@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Recall — MemoryMate{% endblock %}
+{% block content %}
+<section class="page-heading">
+<span class="eyebrow">RECALL EXPLORER</span>
+<h1>Search the agent's memory</h1>
+<p>Enter a query and inspect the retrieved demo memories.</p>
+</section>
+<section class="glass tool-card">
+<form id="recallForm">
+<input id="recallInput" placeholder="What programming language does the user prefer?" required>
+<button>Recall</button>
+</form>
+<div id="recallResults" class="results"></div>
+</section>
+{% endblock %}

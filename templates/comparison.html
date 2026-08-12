@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Before vs After — MemoryMate{% endblock %}
+{% block content %}
+<section class="page-heading">
+<span class="eyebrow">REAL-WORLD IMPACT</span>
+<h1>From forgetful chatbot to contextual agent</h1>
+<p>Replace these illustrative examples with your team's actual experiment before submission.</p>
+</section>
+<div class="comparison-grid">
+<article class="glass comparison-card">
+<span class="tag">WITHOUT MEMORY</span>
+<h2>Generic</h2>
+<p><b>User:</b> What language should I use for my AI project?</p>
+<p><b>Agent:</b> Python, JavaScript, Java and Go are possible choices depending on requirements.</p>
+</article>
+<article class="glass comparison-card">
+<span class="tag">WITH HINDSIGHT</span>
+<h2>Context-aware</h2>
+<p><b>Recalled:</b> The user prefers Python for AI and automation projects.</p>
+<p><b>Agent:</b> Since you previously preferred Python, it is a strong starting point unless new requirements suggest otherwise.</p>
+</article>
+</div>
+<div class="glass timeline">
+<h2>Learning curve demonstration</h2>
+<div class="steps">
+<div><b>1</b><span>Preference retained</span></div>
+<div><b>5</b><span>Project context accumulates</span></div>
+<div><b>10</b><span>Past decisions become useful</span></div>
+<div><b>20</b><span>More relevant personalization</span></div>
+</div>
+<p class="note">These numbers are illustrative, not measured benchmark results.</p>
+</div>
+{% endblock %}

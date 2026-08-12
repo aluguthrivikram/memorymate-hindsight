@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Chat — MemoryMate{% endblock %}
+{% block content %}
+<section class="hero">
+<span class="eyebrow">HINDSIGHT MEMORY DEMO</span>
+<h1>An AI agent that remembers what matters.</h1>
+<p>Chat with the demo agent and inspect recalled memory before the response.</p>
+</section>
+<section class="glass chat-card">
+<div id="chatMessages" class="messages">
+<div class="message assistant"><div class="avatar">🤖</div><div><b>MemoryMate</b><p>Try: “What programming language do I prefer?”</p></div></div>
+</div>
+<form id="chatForm" class="composer">
+<input id="messageInput" placeholder="Type a message..." autocomplete="off" required>
+<button>Send</button>
+</form>
+</section>
+<section class="stats">
+<div class="glass stat"><b>Retain</b><span>Store useful experience</span></div>
+<div class="glass stat"><b>Recall</b><span>Find relevant memory</span></div>
+<div class="glass stat"><b>Personalize</b><span>Use context in responses</span></div>
+</section>
+{% endblock %}
